@@ -22,13 +22,6 @@ Abra o endereço indicado pelo Vite. Para gerar a versão de produção, execute
 - `limparEntrada` remove caracteres inválidos durante a digitação (só dígitos no ano; letras, números e hífen na placa).
 - `handleSubmit` impede o recarregamento da página, verifica os dados e usa `JSON.stringify` para montar o corpo. O ano vai como número e a placa sai em maiúsculas e sem hífen.
 
-## Publicação
-
-1. Crie um repositório no GitHub e envie o conteúdo desta pasta, com o `package.json` na raiz.
-2. Na Vercel, selecione **Add New → Project** e importe o repositório.
-3. Selecione **Vite** como framework. Use `npm run build` e saída `dist` se precisar preencher esses campos.
-4. Selecione **Deploy**. Abra e teste a URL de produção antes de entregar o link.
-
 ## Link da aplicação
 
 Substitua pelo endereço gerado na Vercel: https://SEU-PROJETO.vercel.app
